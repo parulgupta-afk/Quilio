@@ -14,6 +14,9 @@ function getEmbeddingModelName() {
 function getEmbeddingDims() {
   return Number(process.env.EMBEDDING_DIMS || process.env.GEMINI_EMBEDDING_DIMS || 768);
 }
+/**
+ * Return the resolved Gemini chat, writing, and embedding model configuration.
+ */
 function getModelConfig() {
   return {
     chatModel: getChatModelName(),
