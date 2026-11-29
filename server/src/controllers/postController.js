@@ -7,6 +7,9 @@ const Like = require('../models/Like');
 const Bookmark = require('../models/Bookmark');
 const { processPostEmbeddings } = require('../services/embeddingPipeline');
 
+/**
+ * Generate a URL-safe unique slug from a post title.
+ */
 function makeSlug(title) {
   return (
     String(title || 'post')
