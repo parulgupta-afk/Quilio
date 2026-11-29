@@ -6,6 +6,9 @@ const cloudinary = require('../config/cloudinary');
 // @desc    Upload image to Cloudinary
 // @route   POST /api/upload
 // @access  Private
+/**
+ * Upload an in-memory image buffer to Cloudinary and return its URL.
+ */
 const uploadImage = async (req, res) => {
   try {
     if (!req.file) {
