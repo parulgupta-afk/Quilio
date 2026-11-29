@@ -3,6 +3,10 @@
  */
 const Notification = require('../models/Notification');
 
+/**
+ * Persist a notification document and emit it to the recipient's socket room.
+ * @returns {Promise<import('mongoose').Document|null>}
+ */
 async function createNotification({ recipient, recipientId, sender, senderId, type, post, postId, message, io }) {
   try {
     const targetRecipient = recipient || recipientId;
