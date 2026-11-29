@@ -1,3 +1,6 @@
+/**
+ * Unit tests for keyword search controller validation and queries.
+ */
 const { describe, it } = require('node:test');
 const assert = require('node:assert/strict');
 const { search } = require('../src/controllers/searchController');
