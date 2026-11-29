@@ -14,6 +14,9 @@ const createNotification = require('../utils/createNotification');
 
 // @desc    Follow a user
 // @route   POST /api/social/follow/:userId
+/**
+ * Follow another user and emit a follow notification.
+ */
 const followUser = async (req, res) => {
   try {
     const targetUserId = req.params.userId;
