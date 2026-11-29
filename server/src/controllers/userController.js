@@ -7,6 +7,9 @@ const Follow = require('../models/Follow');
 // @desc    Get user profile by ID
 // @route   GET /api/users/:id
 // @access  Public
+/**
+ * Fetch a user's public profile and follower/following counts.
+ */
 const getUserProfile = async (req, res) => {
   try {
     const user = await User.findById(req.params.id).select(
