@@ -3,6 +3,9 @@
  * [Source 1] → sources[0] (one-based labels in model text)
  */
 
+/**
+ * Map retrieved chunks into 1-based grounded source descriptors.
+ */
 function buildGroundedSources(relevantChunks) {
   return (relevantChunks || []).map((c, i) => ({
     index: i + 1,
