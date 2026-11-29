@@ -7,6 +7,9 @@ function isNonEmptyString(v) {
   return typeof v === 'string' && v.trim().length > 0;
 }
 
+/**
+ * Return Express middleware validating `req.body` fields against simple rules.
+ */
 function validateBody(rules) {
   return (req, res, next) => {
     const errors = [];
