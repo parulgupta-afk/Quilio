@@ -4,6 +4,9 @@
  * and production Vercel deployment (https://quilio-olive.vercel.app).
  */
 
+/**
+ * Build the deduplicated list of allowed CORS origins from env and defaults.
+ */
 function getAllowedOrigins() {
   const envOrigins = [
     process.env.CLIENT_URL,
