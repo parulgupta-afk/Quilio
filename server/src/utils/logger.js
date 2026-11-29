@@ -1,6 +1,9 @@
 /**
  * Lightweight structured logger — no secrets, no full prompts.
  */
+/**
+ * Emit a structured JSON log line with sensitive fields stripped.
+ */
 function log(level, event, meta = {}) {
   const safe = { ...meta };
   delete safe.password;
