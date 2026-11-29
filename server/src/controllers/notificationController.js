@@ -6,6 +6,9 @@ const Notification = require('../models/Notification');
 // @desc    Get my notifications
 // @route   GET /api/notifications
 // @access  Private
+/**
+ * Fetch the authenticated user's latest notifications and unread count.
+ */
 const getNotifications = async (req, res) => {
   try {
     const notifications = await Notification.find({ recipient: req.user._id })
