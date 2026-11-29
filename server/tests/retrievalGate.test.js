@@ -1,3 +1,6 @@
+/**
+ * Unit test verifying RAG_MIN_SCORE stays within [0, 1].
+ */
 const { describe, it } = require('node:test');
 const assert = require('node:assert/strict');
 describe('RAG_MIN_SCORE', () => {
