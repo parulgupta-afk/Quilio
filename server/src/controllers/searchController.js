@@ -6,6 +6,9 @@ const User = require('../models/User');
 
 // @desc    Search posts and users
 // @route   GET /api/search?q=keyword
+/**
+ * Search published posts and users by keyword query.
+ */
 const search = async (req, res) => {
   try {
     const q = (req.query.q || '').trim();
