@@ -3,6 +3,9 @@
  */
 import axios from 'axios';
 
+/**
+ * Resolve the backend API base URL from Vite env or localhost fallback.
+ */
 export function getApiBaseUrl() {
   const rawApiUrl = import.meta.env.VITE_API_URL;
   if (rawApiUrl && rawApiUrl.trim()) {
