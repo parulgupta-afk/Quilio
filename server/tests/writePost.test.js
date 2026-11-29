@@ -1,3 +1,6 @@
+/**
+ * Unit tests for post creation controller validation and persistence.
+ */
 const { describe, it } = require('node:test');
 const assert = require('node:assert/strict');
 const { createPost } = require('../src/controllers/postController');
