@@ -8,6 +8,9 @@ const { generateLearnContent } = require('../services/aiService');
 
 const { checkAIRateLimit } = require('../services/aiRateLimit');
 
+/**
+ * Format a Quiz document for client consumption without exposing answer keys.
+ */
 function formatLearnResponse(quiz, cached) {
   const safeQuestions = (quiz.questions || []).map((q) => ({
     question: q.question,
