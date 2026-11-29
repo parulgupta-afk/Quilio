@@ -5,6 +5,9 @@ import { io } from 'socket.io-client';
 
 let socket = null;
 
+/**
+ * Resolve the Socket.IO server origin from Vite env or API URL.
+ */
 export function getSocketUrl() {
   // 1. Explicit socket URL if provided
   const explicitSocketUrl = import.meta.env.VITE_SOCKET_URL;
