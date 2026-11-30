@@ -8,6 +8,9 @@ export function postHref(post) {
   return post?.slug ? `/post/${post.slug}` : `/post/${post?._id}`;
 }
 
+/**
+ * Estimate reading time in minutes at 200 words per minute.
+ */
 export function readingMinutes(post) {
   const text = `${post?.title || ''} ${post?.excerpt || ''} ${post?.content || ''}`;
   const words = text.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
