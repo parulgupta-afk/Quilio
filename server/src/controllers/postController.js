@@ -259,6 +259,9 @@ const deletePost = async (req, res) => {
   }
 };
 
+/**
+ * Create an editable fork of an existing published post with lineage tracking.
+ */
 const forkPost = async (req, res) => {
   try {
     const source = await Post.findById(req.params.id).populate('author', 'name');
