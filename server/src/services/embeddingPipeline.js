@@ -129,6 +129,9 @@ async function retrieveAtlas(postId, queryEmbedding, topK, minScore, filterWeak)
   }
 }
 
+/**
+ * Retrieve the top-K most relevant chunks for a post using Atlas or in-app scoring.
+ */
 async function retrieveRelevantChunks(postId, queryEmbedding, topK = 4, options = {}) {
   const minScore = options.minScore ?? DEFAULT_MIN_SCORE;
   const filterWeak = options.filterWeak !== false;
