@@ -23,6 +23,9 @@ function getGenAI() {
 /**
  * Generate embedding using configured model. Validates dimension before return.
  */
+/**
+ * Generate a normalized embedding vector for the given text via Gemini.
+ */
 async function generateEmbedding(text) {
   const modelName = getEmbeddingModelName();
   const expectedDims = getEmbeddingDims();
