@@ -54,6 +54,9 @@ const markAsRead = async (req, res) => {
 // @desc    Mark all as read
 // @route   PUT /api/notifications/read-all
 // @access  Private
+/**
+ * Mark all unread notifications for the current user as read.
+ */
 const markAllAsRead = async (req, res) => {
   try {
     await Notification.updateMany(
