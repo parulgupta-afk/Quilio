@@ -19,6 +19,9 @@ const memoryFallback = new Map();
  * Atomic-ish daily counter using findOneAndUpdate.
  * Reset window: if resetAt is in the past, reset count to 1.
  */
+/**
+ * Atomically increment and check a user's daily AI request quota.
+ */
 async function checkAIRateLimit(userId, limit = Number(process.env.AI_DAILY_LIMIT || 40)) {
   if (!userId) return false;
   const key = `ai:${String(userId)}`;
