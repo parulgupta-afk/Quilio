@@ -32,6 +32,9 @@ async function getPostEmbedding(postId) {
 // @desc    Get similar posts based on embeddings
 // @route   GET /api/recommend/similar/:postId
 // @access  Public
+/**
+ * Find semantically similar published posts using averaged chunk embeddings.
+ */
 const getSimilarPosts = async (req, res) => {
   try {
     const postId = req.params.postId;
