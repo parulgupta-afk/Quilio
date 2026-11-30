@@ -243,6 +243,9 @@ const removeBookmark = async (req, res) => {
 
 // @desc    Add a comment
 // @route   POST /api/social/comment/:postId
+/**
+ * Add a comment or reply to a post and notify the relevant user.
+ */
 const addComment = async (req, res) => {
   try {
     const { content, parentCommentId } = req.body;
