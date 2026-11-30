@@ -75,6 +75,9 @@ async function checkAIRateLimit(userId, limit = Number(process.env.AI_DAILY_LIMI
   }
 }
 
+/**
+ * In-memory fallback rate limiter used when MongoDB is disconnected.
+ */
 function memoryCheck(key, limit, dayMs) {
   const now = Date.now();
   let u = memoryFallback.get(key);
