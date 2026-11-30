@@ -3,6 +3,9 @@
  * Usage: router.post('/x', validateBody({ title: 'string', content: 'string' }), handler)
  */
 
+/**
+ * Return true if the value is a string with non-whitespace characters.
+ */
 function isNonEmptyString(v) {
   return typeof v === 'string' && v.trim().length > 0;
 }
