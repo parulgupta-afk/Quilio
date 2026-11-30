@@ -145,6 +145,9 @@ const submitQuiz = async (req, res) => {
 
 // @desc    Get my learning progress
 // @route   GET /api/learn/progress/me
+/**
+ * Fetch the authenticated user's past quiz attempts and scores.
+ */
 const getMyProgress = async (req, res) => {
   try {
     const attempts = await QuizAttempt.find({ user: req.user._id })
