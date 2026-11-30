@@ -54,6 +54,9 @@ function validateAnswerCitations(answerText, relevantChunks) {
   };
 }
 
+/**
+ * Filter model-returned source objects to only those matching allowed chunk indices.
+ */
 function filterModelSources(modelSources, allowedChunks) {
   const allowed = new Set((allowedChunks || []).map((c) => c.chunkIndex));
   if (!Array.isArray(modelSources) || !modelSources.length) {
