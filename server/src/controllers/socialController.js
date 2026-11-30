@@ -105,6 +105,9 @@ const unfollowUser = async (req, res) => {
 
 // @desc    Like a post
 // @route   POST /api/social/like/:postId
+/**
+ * Like a post and notify the author.
+ */
 const likePost = async (req, res) => {
   try {
     const postId = req.params.postId;
