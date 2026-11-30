@@ -15,6 +15,9 @@ function buildGroundedSources(relevantChunks) {
   }));
 }
 
+/**
+ * Extract sorted unique 1-based `[Source N]` citation indices from model text.
+ */
 function parseSourceRefsFromAnswer(answerText) {
   const text = String(answerText || '');
   const refs = new Set();
