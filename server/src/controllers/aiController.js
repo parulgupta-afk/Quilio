@@ -16,6 +16,9 @@ const logger = require('../utils/logger');
 
 // @desc    Chat with a specific post (RAG)
 // @route   POST /api/ai/chat/:postId
+/**
+ * Answer a user question about a post using retrieved RAG chunks and citation validation.
+ */
 const chatWithBlog = async (req, res) => {
   try {
     const { question, history = [] } = req.body;
