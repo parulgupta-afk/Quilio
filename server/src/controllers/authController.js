@@ -17,6 +17,9 @@ const generateToken = (id) => {
 // @desc    Register new user
 // @route   POST /api/auth/register
 // @access  Public
+/**
+ * Register a new user account and issue a JWT.
+ */
 const register = async (req, res) => {
   try {
     const { name, email, password } = req.body;
