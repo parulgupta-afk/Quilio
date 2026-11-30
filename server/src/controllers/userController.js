@@ -42,6 +42,9 @@ const getUserProfile = async (req, res) => {
 // @desc    Update my profile
 // @route   PUT /api/users/me
 // @access  Private
+/**
+ * Update the authenticated user's profile fields.
+ */
 const updateProfile = async (req, res) => {
   try {
     const user = await User.findById(req.user._id);
