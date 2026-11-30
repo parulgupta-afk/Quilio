@@ -80,6 +80,9 @@ const getLearnContent = async (req, res) => {
 
 // @desc    Submit quiz answers
 // @route   POST /api/learn/:postId/submit
+/**
+ * Grade a submitted quiz attempt, persist the score, and return explanations.
+ */
 const submitQuiz = async (req, res) => {
   try {
     const { answers } = req.body;
