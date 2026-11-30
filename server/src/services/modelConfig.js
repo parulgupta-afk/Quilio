@@ -2,6 +2,9 @@
  * Gemini model configuration (verified against Google deprecations as of 2026-10).
  * https://ai.google.dev/gemini-api/docs/deprecations
  */
+/**
+ * Return the configured Gemini chat model name.
+ */
 function getChatModelName() {
   return process.env.GEMINI_CHAT_MODEL || process.env.GEMINI_MODEL || 'gemini-3.6-flash';
 }
