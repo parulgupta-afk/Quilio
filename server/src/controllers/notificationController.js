@@ -32,6 +32,9 @@ const getNotifications = async (req, res) => {
 // @desc    Mark notification as read
 // @route   PUT /api/notifications/:id/read
 // @access  Private
+/**
+ * Mark a single notification as read for the authenticated user.
+ */
 const markAsRead = async (req, res) => {
   try {
     const notification = await Notification.findOneAndUpdate(
