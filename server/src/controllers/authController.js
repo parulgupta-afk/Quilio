@@ -123,6 +123,9 @@ const login = async (req, res) => {
 // @desc    Get current logged in user
 // @route   GET /api/auth/me
 // @access  Private
+/**
+ * Return the currently authenticated user's profile.
+ */
 const getMe = async (req, res) => {
   try {
     // req.user is already set by the protect middleware
