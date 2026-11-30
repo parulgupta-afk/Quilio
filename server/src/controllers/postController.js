@@ -324,6 +324,9 @@ const getPostForks = async (req, res) => {
 };
 
 /** Restore post content from a revision snapshot (owner only). Current state is saved as a new revision first. */
+/**
+ * Restore a post's title and content to a prior saved revision.
+ */
 const restoreRevision = async (req, res) => {
   try {
     const post = await Post.findById(req.params.id);
