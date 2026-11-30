@@ -124,6 +124,9 @@ const getSimilarPosts = async (req, res) => {
 // @desc    Personalized feed V2
 // @route   GET /api/recommend/feed
 // @access  Private
+/**
+ * Build a personalized feed prioritizing followed authors and recent posts.
+ */
 const getPersonalizedFeed = async (req, res) => {
   try {
     const page = parseInt(req.query.page) || 1;
