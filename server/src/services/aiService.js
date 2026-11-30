@@ -187,6 +187,9 @@ Assistant:`;
 /**
  * Simple cosine similarity between two vectors
  */
+/**
+ * Compute cosine similarity between two numeric embedding vectors.
+ */
 function cosineSimilarity(vecA, vecB) {
   if (!vecA || !vecB || vecA.length !== vecB.length) return 0;
 
