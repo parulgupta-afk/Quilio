@@ -33,6 +33,9 @@ export function getSocketUrl() {
   return 'https://quilio.onrender.com';
 }
 
+/**
+ * Connect (or reuse) the authenticated Socket.IO client instance.
+ */
 export function connectSocket(token) {
   if (!token) return null;
   if (socket?.connected) return socket;
