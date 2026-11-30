@@ -30,6 +30,9 @@ async function mapPool(items, limit, fn) {
   return results;
 }
 
+/**
+ * Chunk a post's content, generate embeddings, and replace stored chunks idempotently.
+ */
 async function processPostEmbeddings(postId, content) {
   const post = await Post.findById(postId);
   if (!post) return { ok: false, reason: 'post_not_found' };
