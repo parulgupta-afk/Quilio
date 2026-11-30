@@ -28,6 +28,9 @@ function getAllowedOrigins() {
   return Array.from(new Set([...envOrigins, ...defaultOrigins]));
 }
 
+/**
+ * Check whether an HTTP or Socket.IO request origin is permitted.
+ */
 function isOriginAllowed(origin) {
   if (!origin) return true; // Allow non-browser requests (Postman, curl, server-to-server)
   const normalized = origin.trim().replace(/\/+$/, '');
