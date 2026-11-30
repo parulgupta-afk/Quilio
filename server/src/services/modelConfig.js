@@ -14,6 +14,9 @@ function getWritingModelName() {
 function getEmbeddingModelName() {
   return process.env.GEMINI_EMBEDDING_MODEL || 'gemini-embedding-001';
 }
+/**
+ * Return the configured embedding vector dimensionality (default 768).
+ */
 function getEmbeddingDims() {
   return Number(process.env.EMBEDDING_DIMS || process.env.GEMINI_EMBEDDING_DIMS || 768);
 }
