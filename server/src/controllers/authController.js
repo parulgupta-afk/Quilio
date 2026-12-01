@@ -73,6 +73,9 @@ const register = async (req, res) => {
 // @desc    Login user
 // @route   POST /api/auth/login
 // @access  Public
+/**
+ * Authenticate an existing user by email and password and issue a JWT.
+ */
 const login = async (req, res) => {
   try {
     const { email, password } = req.body;
