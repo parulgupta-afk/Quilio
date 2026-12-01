@@ -10,6 +10,9 @@ const {
   getModelConfig,
 } = require('./modelConfig');
 
+/**
+ * Lazily initialize and return the GoogleGenerativeAI client instance.
+ */
 function getGenAI() {
   const key = process.env.GEMINI_API_KEY;
   if (!key) {
