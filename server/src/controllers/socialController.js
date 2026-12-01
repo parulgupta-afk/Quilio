@@ -164,6 +164,9 @@ const likePost = async (req, res) => {
 
 // @desc    Unlike a post
 // @route   DELETE /api/social/like/:postId
+/**
+ * Remove a user's like from a post and decrement the like counter.
+ */
 const unlikePost = async (req, res) => {
   try {
     const postId = req.params.postId;
