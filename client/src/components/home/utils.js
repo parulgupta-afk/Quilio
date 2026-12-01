@@ -17,6 +17,9 @@ export function readingMinutes(post) {
   return Math.max(1, Math.round(words / 200));
 }
 
+/**
+ * Strip markdown/HTML and truncate post text to a clean excerpt.
+ */
 export function cleanExcerpt(post, max = 140) {
   const raw = (post?.excerpt || post?.content || '')
     .replace(/#{1,6}\s*/g, '')
