@@ -111,6 +111,9 @@ const getPosts = async (req, res) => {
 
 // @desc    Get single post by slug (or id fallback)
 // @route   GET /api/posts/:slug
+/**
+ * Fetch a single post by slug, including author info and user interaction state.
+ */
 const getPostBySlug = async (req, res) => {
   try {
     const raw = decodeURIComponent(req.params.slug || '').trim();
