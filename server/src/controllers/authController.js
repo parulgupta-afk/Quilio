@@ -146,6 +146,9 @@ const getMe = async (req, res) => {
 // @route   POST /api/auth/google
 // @access  Public
 // Note: GIS uses Client ID only. Client Secret is for server-side code flow (not required here).
+/**
+ * Authenticate or register a user via Google Identity Services token.
+ */
 const googleLogin = async (req, res) => {
   try {
     const { credential, email: bodyEmail, name: bodyName, googleId: bodyGoogleId, avatarUrl: bodyAvatarUrl } = req.body;
