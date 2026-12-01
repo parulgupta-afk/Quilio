@@ -1,5 +1,7 @@
 /**
  * Paragraph-aware text chunker producing offset-tracked segments for embeddings.
+ * @param {string} text
+ * @param {number} [maxChunkSize=500]
  */
 function chunkText(text, maxChunkSize = 500) {
   if (!text || text.trim().length === 0) return [];
