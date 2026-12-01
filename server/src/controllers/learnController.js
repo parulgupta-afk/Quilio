@@ -34,6 +34,9 @@ function formatLearnResponse(quiz, cached) {
 
 // @desc    Get or generate Learn This content
 // @route   GET /api/learn/:postId
+/**
+ * Return cached or newly generated AI study guide, flashcards, and quiz for a post.
+ */
 const getLearnContent = async (req, res) => {
   try {
     const postId = req.params.postId;
