@@ -63,6 +63,9 @@ const createPost = async (req, res) => {
 
 // @desc    Get all published posts (feed)
 // @route   GET /api/posts
+/**
+ * Fetch paginated published posts with optional tag, author, or sort filters.
+ */
 const getPosts = async (req, res) => {
   try {
     const page = parseInt(req.query.page) || 1;
