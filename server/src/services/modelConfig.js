@@ -14,6 +14,9 @@ function getChatModelName() {
 function getWritingModelName() {
   return process.env.GEMINI_WRITING_MODEL || getChatModelName();
 }
+/**
+ * Return the configured Gemini embedding model name.
+ */
 function getEmbeddingModelName() {
   return process.env.GEMINI_EMBEDDING_MODEL || 'gemini-embedding-001';
 }
