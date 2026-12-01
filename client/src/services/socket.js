@@ -64,6 +64,9 @@ export function disconnectSocket() {
   }
 }
 
+/**
+ * Return the active Socket.IO client instance, if initialized.
+ */
 export function getSocket() {
   return socket;
 }
