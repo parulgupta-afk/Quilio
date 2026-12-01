@@ -30,6 +30,9 @@ export function cleanExcerpt(post, max = 140) {
   return `${raw.slice(0, max)}…`;
 }
 
+/**
+ * Derive an uppercase category label from the post's primary tag.
+ */
 export function categoryLabel(post) {
   const tag = post?.tags?.[0];
   if (tag) return String(tag).replace(/-/g, ' ').toUpperCase();
