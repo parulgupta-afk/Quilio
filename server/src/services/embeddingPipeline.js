@@ -113,6 +113,9 @@ async function retrieveInApp(postId, queryEmbedding, topK, minScore, filterWeak)
   return filterWeak ? top.filter((c) => c.score >= minScore) : top;
 }
 
+/**
+ * Query MongoDB Atlas Vector Search for top-K matching chunks of a post.
+ */
 async function retrieveAtlas(postId, queryEmbedding, topK, minScore, filterWeak) {
   try {
     const results = await EmbeddingChunk.aggregate([
