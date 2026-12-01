@@ -8,6 +8,9 @@
 function getChatModelName() {
   return process.env.GEMINI_CHAT_MODEL || process.env.GEMINI_MODEL || 'gemini-3.6-flash';
 }
+/**
+ * Return the configured Gemini writing-assistant model name.
+ */
 function getWritingModelName() {
   return process.env.GEMINI_WRITING_MODEL || getChatModelName();
 }
