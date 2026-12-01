@@ -197,6 +197,9 @@ const unlikePost = async (req, res) => {
 
 // @desc    Bookmark a post
 // @route   POST /api/social/bookmark/:postId
+/**
+ * Bookmark a post for the authenticated user.
+ */
 const bookmarkPost = async (req, res) => {
   try {
     const postId = req.params.postId;
