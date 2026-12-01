@@ -3,6 +3,9 @@
  */
 import { Link } from 'react-router-dom';
 
+/**
+ * Build a plain-text excerpt from a post's summary or markdown content.
+ */
 function excerptOf(post, max = 110) {
   const raw = (post?.excerpt || post?.content || '')
     .replace(/#{1,6}\s*/g, '')
