@@ -3,6 +3,9 @@
  */
 /**
  * Emit a structured JSON log line with sensitive fields stripped.
+ * @param {'info'|'warn'|'error'} level
+ * @param {string} event
+ * @param {Record<string, unknown>} [meta={}]
  */
 function log(level, event, meta = {}) {
   const safe = { ...meta };
