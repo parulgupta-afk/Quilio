@@ -264,6 +264,9 @@ const googleLogin = async (req, res) => {
 // @desc    Ensure demo user exists with known password and log in
 // @route   POST /api/auth/demo-login
 // @access  Public
+/**
+ * Log in as the seeded demo user (disabled in production).
+ */
 const demoLogin = async (req, res) => {
   try {
     if (process.env.NODE_ENV === 'production') {
