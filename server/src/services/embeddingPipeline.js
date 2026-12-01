@@ -17,6 +17,9 @@ const CONCURRENCY = 3;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+/**
+ * Map over items with bounded concurrency.
+ */
 async function mapPool(items, limit, fn) {
   const results = new Array(items.length);
   let i = 0;
