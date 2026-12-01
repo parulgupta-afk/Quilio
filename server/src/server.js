@@ -70,7 +70,9 @@ const startServer = async () => {
 
   const shutdown = () => {
     logger.info('server_shutdown', {});
-    server.close(() => process.exit(0));
+    io.close(() => {
+      server.close(() => process.exit(0));
+    });
     setTimeout(() => process.exit(1), 10000);
   };
   process.on('SIGTERM', shutdown);
