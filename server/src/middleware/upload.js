@@ -7,6 +7,9 @@ const path = require('path');
 // Store file in memory so we can upload directly to Cloudinary
 const storage = multer.memoryStorage();
 
+/**
+ * Validate uploaded image file extensions and MIME types.
+ */
 const fileFilter = (req, file, cb) => {
   const allowedTypes = /jpeg|jpg|png|gif|webp/;
   const extname = allowedTypes.test(
