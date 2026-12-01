@@ -25,6 +25,9 @@ function makeSlug(title) {
 
 // @desc    Create a new post
 // @route   POST /api/posts
+/**
+ * Create a new post, record its initial revision, and optionally queue embeddings.
+ */
 const createPost = async (req, res) => {
   try {
     const { title, content, coverImageUrl, tags, status } = req.body;
