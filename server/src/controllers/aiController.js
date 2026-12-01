@@ -80,6 +80,9 @@ const chatWithBlog = async (req, res) => {
 
 // @desc    Manually trigger embedding generation
 // @route   POST /api/ai/embed/:postId
+/**
+ * Trigger embedding generation for a post by its ID.
+ */
 const generatePostEmbeddings = async (req, res) => {
   try {
     const post = await Post.findById(req.params.postId);
