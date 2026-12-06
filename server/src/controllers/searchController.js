@@ -8,6 +8,8 @@ const User = require('../models/User');
 // @route   GET /api/search?q=keyword
 /**
  * Search published posts and users by keyword query.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const search = async (req, res) => {
   try {
