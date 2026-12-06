@@ -30,6 +30,7 @@ function getAllowedOrigins() {
 
 /**
  * Check whether an HTTP or Socket.IO request origin is permitted.
+ * @param {string|undefined} origin
  */
 function isOriginAllowed(origin) {
   if (!origin) return true; // Allow non-browser requests (Postman, curl, server-to-server)
