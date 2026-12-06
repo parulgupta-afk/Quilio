@@ -7,6 +7,7 @@ const User = require('../models/User');
 // Generate JWT
 /**
  * Sign a JWT for the given user ID.
+ * @param {string} id
  */
 const generateToken = (id) => {
   return jwt.sign({ id }, process.env.JWT_SECRET, {
