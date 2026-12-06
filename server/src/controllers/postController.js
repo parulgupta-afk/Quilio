@@ -180,6 +180,9 @@ const getMyPosts = async (req, res) => {
 
 // @desc    Get published posts by author
 // @route   GET /api/posts/author/:userId
+/**
+ * Fetch published posts authored by a specific user ID.
+ */
 const getPostsByAuthor = async (req, res) => {
   try {
     const posts = await Post.find({
