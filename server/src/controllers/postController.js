@@ -162,6 +162,9 @@ const getPostBySlug = async (req, res) => {
 
 // @desc    Get my posts (published + drafts)
 // @route   GET /api/posts/me/all
+/**
+ * Fetch all posts (drafts and published) authored by the authenticated user.
+ */
 const getMyPosts = async (req, res) => {
   try {
     const posts = await Post.find({ author: req.user._id })
