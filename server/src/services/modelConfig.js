@@ -28,6 +28,7 @@ function getEmbeddingDims() {
 }
 /**
  * Return the resolved Gemini chat, writing, and embedding model configuration.
+ * @returns {{ chatModel: string, writingModel: string, embeddingModel: string, embeddingDims: number }}
  */
 function getModelConfig() {
   return {
