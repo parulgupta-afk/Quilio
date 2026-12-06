@@ -429,6 +429,9 @@ Rules:
  * Conversational writing assistant.
  * modes: brainstorm | expand | complete | review | rewrite | outline
  */
+/**
+ * Generate or refine post content with Gemini writing assistance.
+ */
 async function writeWithAI({ mode, title, draft, userMessage, history = [] }) {
   try {
     const model = getGenAI().getGenerativeModel({
