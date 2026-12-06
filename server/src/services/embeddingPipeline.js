@@ -15,6 +15,9 @@ const ATLAS_INDEX = process.env.ATLAS_VECTOR_INDEX || 'embedding_vector_index';
 const MAX_ATTEMPTS = 3;
 const CONCURRENCY = 3;
 
+/**
+ * Promise-based delay helper for rate-limit retries.
+ */
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /**
