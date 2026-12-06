@@ -132,6 +132,8 @@ const login = async (req, res) => {
 // @access  Private
 /**
  * Return the currently authenticated user's profile.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const getMe = async (req, res) => {
   try {
