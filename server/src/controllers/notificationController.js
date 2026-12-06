@@ -36,6 +36,8 @@ const getNotifications = async (req, res) => {
 // @access  Private
 /**
  * Mark a single notification as read for the authenticated user.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const markAsRead = async (req, res) => {
   try {
