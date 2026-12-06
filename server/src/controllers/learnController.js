@@ -155,6 +155,8 @@ const submitQuiz = async (req, res) => {
 // @route   GET /api/learn/progress/me
 /**
  * Fetch the authenticated user's past quiz attempts and scores.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const getMyProgress = async (req, res) => {
   try {
