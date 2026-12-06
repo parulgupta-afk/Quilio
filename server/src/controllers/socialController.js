@@ -311,6 +311,9 @@ const addComment = async (req, res) => {
 
 // @desc    Get comments for a post
 // @route   GET /api/social/comments/:postId
+/**
+ * Fetch all comments for a given post ID ordered chronologically.
+ */
 const getComments = async (req, res) => {
   try {
     const comments = await Comment.find({ post: req.params.postId })
