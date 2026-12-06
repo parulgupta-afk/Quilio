@@ -71,9 +71,17 @@ const startServer = async () => {
   const shutdown = () => {
     logger.info('server_shutdown', {});
     io.close(() => {
-      server.close(() => process.exit(0));
+      server.close(async () => {
+        try {
+          const mongoose = require('mongoose');
+          if (mongoose.connection.readyState !== 0) {
+            await mongoose.connection.close(false);
+          }
+        } catch {}
+        process.exit(0);
+      });
     });
-    setTimeout(() => process.exit(1), 10000);
+    setTimeout(() => process.exit(1), 10000).unref();
   };
   process.on('SIGTERM', shutdown);
   process.on('SIGINT', shutdown);
