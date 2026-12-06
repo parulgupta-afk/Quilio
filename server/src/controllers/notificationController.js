@@ -8,6 +8,8 @@ const Notification = require('../models/Notification');
 // @access  Private
 /**
  * Fetch the authenticated user's latest notifications and unread count.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const getNotifications = async (req, res) => {
   try {
