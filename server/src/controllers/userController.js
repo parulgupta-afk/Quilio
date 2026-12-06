@@ -9,6 +9,8 @@ const Follow = require('../models/Follow');
 // @access  Public
 /**
  * Fetch a user's public profile and follower/following counts.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const getUserProfile = async (req, res) => {
   try {
