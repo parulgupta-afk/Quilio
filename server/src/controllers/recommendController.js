@@ -7,7 +7,8 @@ const Follow = require('../models/Follow');
 const { cosineSimilarity } = require('../services/aiService');
 
 /**
- * Average the embeddings of all chunks of a post to get a post-level vector
+ * Average the embeddings of all chunks of a post to get a post-level vector.
+ * @param {string} postId
  */
 async function getPostEmbedding(postId) {
   const chunks = await EmbeddingChunk.find({ post: postId });
