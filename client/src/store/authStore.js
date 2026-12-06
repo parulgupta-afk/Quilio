@@ -167,6 +167,7 @@ const useAuthStore = create(
         }
       },
 
+      /** Clear the current authentication error message. */
       clearError: () => set({ error: null }),
 
       // Merge profile fields into current user (e.g. after avatar save)
