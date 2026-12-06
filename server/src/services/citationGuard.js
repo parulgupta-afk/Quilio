@@ -5,6 +5,7 @@
 
 /**
  * Map retrieved chunks into 1-based grounded source descriptors.
+ * @param {Array<object>} relevantChunks
  */
 function buildGroundedSources(relevantChunks) {
   return (relevantChunks || []).map((c, i) => ({
