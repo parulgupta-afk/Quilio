@@ -21,6 +21,8 @@ const memoryFallback = new Map();
  */
 /**
  * Atomically increment and check a user's daily AI request quota.
+ * @param {string} userId
+ * @param {number} [limit]
  */
 async function checkAIRateLimit(userId, limit = Number(process.env.AI_DAILY_LIMIT || 40)) {
   if (!userId) return false;
