@@ -228,6 +228,9 @@ const bookmarkPost = async (req, res) => {
 
 // @desc    Remove bookmark
 // @route   DELETE /api/social/bookmark/:postId
+/**
+ * Remove a post from the authenticated user's bookmarks.
+ */
 const removeBookmark = async (req, res) => {
   try {
     const postId = req.params.postId;
