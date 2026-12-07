@@ -63,6 +63,8 @@ const markAsRead = async (req, res) => {
 // @access  Private
 /**
  * Mark all unread notifications for the current user as read.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const markAllAsRead = async (req, res) => {
   try {
