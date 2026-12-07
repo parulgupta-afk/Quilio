@@ -257,6 +257,9 @@ const updatePost = async (req, res) => {
 
 // @desc    Delete a post
 // @route   DELETE /api/posts/:id
+/**
+ * Delete a post and its associated revisions if requested by the author.
+ */
 const deletePost = async (req, res) => {
   try {
     const post = await Post.findById(req.params.id);
