@@ -6,6 +6,7 @@
 
 /**
  * Build the deduplicated list of allowed CORS origins from env and defaults.
+ * @returns {string[]}
  */
 function getAllowedOrigins() {
   const envOrigins = [
