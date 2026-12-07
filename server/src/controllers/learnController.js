@@ -89,6 +89,8 @@ const getLearnContent = async (req, res) => {
 // @route   POST /api/learn/:postId/submit
 /**
  * Grade a submitted quiz attempt, persist the score, and return explanations.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const submitQuiz = async (req, res) => {
   try {
