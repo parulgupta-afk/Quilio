@@ -6,6 +6,9 @@ const User = require('../models/User');
 
 /**
  * Express middleware that requires a valid JWT and attaches `req.user`.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
+ * @param {import('express').NextFunction} next
  */
 const protect = async (req, res, next) => {
   try {
