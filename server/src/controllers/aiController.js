@@ -110,6 +110,8 @@ const generatePostEmbeddings = async (req, res) => {
 // @route   POST /api/ai/write
 /**
  * Provide AI writing assistance (draft, expand, polish, outline) for posts.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const writeAssist = async (req, res) => {
   try {
