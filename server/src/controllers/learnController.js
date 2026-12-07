@@ -38,6 +38,8 @@ function formatLearnResponse(quiz, cached) {
 // @route   GET /api/learn/:postId
 /**
  * Return cached or newly generated AI study guide, flashcards, and quiz for a post.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const getLearnContent = async (req, res) => {
   try {
