@@ -4,6 +4,7 @@
  */
 /**
  * Return the configured Gemini chat model name.
+ * @returns {string}
  */
 function getChatModelName() {
   return process.env.GEMINI_CHAT_MODEL || process.env.GEMINI_MODEL || 'gemini-3.6-flash';
