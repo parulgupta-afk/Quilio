@@ -17,6 +17,7 @@ export const AVATAR_OPTIONS = [
 
 /**
  * Derive up to two uppercase initials from a user's display name.
+ * @param {string} [name='']
  */
 export function getInitials(name = '') {
   const parts = String(name).trim().split(/\s+/).filter(Boolean);
