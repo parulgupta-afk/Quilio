@@ -132,6 +132,9 @@ function chunkText(text, maxChunkSize = 500) {
  */
 /**
  * Answer a question grounded in retrieved post chunks and chat history.
+ * @param {string} question
+ * @param {Array<object>} contextChunks
+ * @param {Array<object>} [conversationHistory=[]]
  */
 async function chatWithPost(question, contextChunks, conversationHistory = []) {
   try {
