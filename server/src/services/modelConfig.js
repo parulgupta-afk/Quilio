@@ -11,6 +11,7 @@ function getChatModelName() {
 }
 /**
  * Return the configured Gemini writing-assistant model name.
+ * @returns {string}
  */
 function getWritingModelName() {
   return process.env.GEMINI_WRITING_MODEL || getChatModelName();
