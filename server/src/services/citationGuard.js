@@ -18,6 +18,7 @@ function buildGroundedSources(relevantChunks) {
 
 /**
  * Extract sorted unique 1-based `[Source N]` citation indices from model text.
+ * @param {string} answerText
  */
 function parseSourceRefsFromAnswer(answerText) {
   const text = String(answerText || '');
