@@ -28,6 +28,7 @@ function getGenAI() {
  */
 /**
  * Generate a normalized embedding vector for the given text via Gemini.
+ * @param {string} text
  */
 async function generateEmbedding(text) {
   const modelName = getEmbeddingModelName();
