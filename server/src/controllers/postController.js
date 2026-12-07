@@ -201,6 +201,9 @@ const getPostsByAuthor = async (req, res) => {
 
 // @desc    Update a post
 // @route   PUT /api/posts/:id
+/**
+ * Update a post's title, content, tags, or status and record a new revision.
+ */
 const updatePost = async (req, res) => {
   try {
     const post = await Post.findById(req.params.id);
