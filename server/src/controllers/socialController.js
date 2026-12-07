@@ -16,6 +16,8 @@ const createNotification = require('../utils/createNotification');
 // @route   POST /api/social/follow/:userId
 /**
  * Follow another user and emit a follow notification.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const followUser = async (req, res) => {
   try {
