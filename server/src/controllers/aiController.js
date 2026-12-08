@@ -20,6 +20,7 @@ const logger = require('../utils/logger');
  * Answer a user question about a post using retrieved RAG chunks and citation validation.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const chatWithBlog = async (req, res) => {
   try {
