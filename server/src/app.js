@@ -45,6 +45,7 @@ const authLimiter = rateLimit({
   message: { message: 'Too many auth attempts. Try again later.', code: 'RATE_LIMIT' },
   standardHeaders: true,
   legacyHeaders: false,
+  skip: (req) => req.path === '/me',
 });
 app.use('/api/auth', authLimiter);
 
