@@ -439,6 +439,7 @@ Rules:
  */
 /**
  * Generate or refine post content with Gemini writing assistance.
+ * @param {{ mode: string, title?: string, draft?: string, userMessage?: string, history?: Array<object> }} options
  */
 async function writeWithAI({ mode, title, draft, userMessage, history = [] }) {
   try {
