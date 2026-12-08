@@ -128,6 +128,11 @@ async function retrieveInApp(postId, queryEmbedding, topK, minScore, filterWeak)
 
 /**
  * Query MongoDB Atlas Vector Search for top-K matching chunks of a post.
+ * @param {string} postId
+ * @param {number[]} queryEmbedding
+ * @param {number} topK
+ * @param {number} minScore
+ * @param {boolean} filterWeak
  */
 async function retrieveAtlas(postId, queryEmbedding, topK, minScore, filterWeak) {
   try {
