@@ -40,6 +40,7 @@ function formatLearnResponse(quiz, cached) {
  * Return cached or newly generated AI study guide, flashcards, and quiz for a post.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const getLearnContent = async (req, res) => {
   try {
