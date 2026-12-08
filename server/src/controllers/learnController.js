@@ -92,6 +92,7 @@ const getLearnContent = async (req, res) => {
  * Grade a submitted quiz attempt, persist the score, and return explanations.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const submitQuiz = async (req, res) => {
   try {
