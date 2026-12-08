@@ -315,6 +315,9 @@ const forkPost = async (req, res) => {
   }
 };
 
+/**
+ * Fetch revision history snapshots for a post (owner-only).
+ */
 const getPostRevisions = async (req, res) => {
   try {
     const post = await Post.findById(req.params.id);
