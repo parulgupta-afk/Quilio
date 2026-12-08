@@ -229,6 +229,8 @@ function cosineSimilarity(vecA, vecB) {
  */
 /**
  * Generate structured study guide, flashcards, and quiz questions for a post.
+ * @param {string} title
+ * @param {string} content
  */
 async function generateLearnContent(title, content) {
   const prompt = `You are an expert educational content creator.
