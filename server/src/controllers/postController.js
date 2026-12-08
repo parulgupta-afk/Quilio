@@ -203,6 +203,8 @@ const getPostsByAuthor = async (req, res) => {
 // @route   PUT /api/posts/:id
 /**
  * Update a post's title, content, tags, or status and record a new revision.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const updatePost = async (req, res) => {
   try {
