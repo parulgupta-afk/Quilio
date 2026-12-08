@@ -37,6 +37,7 @@ async function getPostEmbedding(postId) {
  * Find semantically similar published posts using averaged chunk embeddings.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const getSimilarPosts = async (req, res) => {
   try {
