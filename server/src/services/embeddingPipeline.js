@@ -108,6 +108,11 @@ async function processPostEmbeddings(postId, content) {
 
 /**
  * Score and rank post chunks in-memory using cosine similarity.
+ * @param {string} postId
+ * @param {number[]} queryEmbedding
+ * @param {number} topK
+ * @param {number} minScore
+ * @param {boolean} filterWeak
  */
 async function retrieveInApp(postId, queryEmbedding, topK, minScore, filterWeak) {
   const chunks = await EmbeddingChunk.find({ post: postId }).lean();
