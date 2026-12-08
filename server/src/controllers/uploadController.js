@@ -10,6 +10,7 @@ const cloudinary = require('../config/cloudinary');
  * Upload an in-memory image buffer to Cloudinary and return its URL.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const uploadImage = async (req, res) => {
   try {
