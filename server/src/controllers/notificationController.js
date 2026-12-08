@@ -10,6 +10,7 @@ const Notification = require('../models/Notification');
  * Fetch the authenticated user's latest notifications and unread count.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const getNotifications = async (req, res) => {
   try {
