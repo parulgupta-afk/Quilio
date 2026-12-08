@@ -18,6 +18,7 @@ function getWritingModelName() {
 }
 /**
  * Return the configured Gemini embedding model name.
+ * @returns {string}
  */
 function getEmbeddingModelName() {
   return process.env.GEMINI_EMBEDDING_MODEL || 'gemini-embedding-001';
