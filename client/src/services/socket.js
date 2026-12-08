@@ -7,6 +7,7 @@ let socket = null;
 
 /**
  * Resolve the Socket.IO server origin from Vite env or API URL.
+ * @returns {string}
  */
 export function getSocketUrl() {
   // 1. Explicit socket URL if provided
