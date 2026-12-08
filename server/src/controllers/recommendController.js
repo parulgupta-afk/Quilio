@@ -134,6 +134,7 @@ const getSimilarPosts = async (req, res) => {
  * Build a personalized feed prioritizing followed authors and recent posts.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const getPersonalizedFeed = async (req, res) => {
   try {
