@@ -49,6 +49,9 @@ const protect = async (req, res, next) => {
 
 /**
  * Express middleware that attaches `req.user` when a valid JWT is present, without failing otherwise.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
+ * @param {import('express').NextFunction} next
  */
 const optionalAuth = async (req, res, next) => {
   try {
