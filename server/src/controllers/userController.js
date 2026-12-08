@@ -11,6 +11,7 @@ const Follow = require('../models/Follow');
  * Fetch a user's public profile and follower/following counts.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const getUserProfile = async (req, res) => {
   try {
