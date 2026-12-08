@@ -10,6 +10,7 @@ const User = require('../models/User');
  * Search published posts and users by keyword query.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const search = async (req, res) => {
   try {
