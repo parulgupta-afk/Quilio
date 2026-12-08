@@ -49,6 +49,7 @@ const getUserProfile = async (req, res) => {
  * Update the authenticated user's profile fields.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const updateProfile = async (req, res) => {
   try {
