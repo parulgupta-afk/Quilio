@@ -25,6 +25,7 @@ function getEmbeddingModelName() {
 }
 /**
  * Return the configured embedding vector dimensionality (default 768).
+ * @returns {number}
  */
 function getEmbeddingDims() {
   return Number(process.env.EMBEDDING_DIMS || process.env.GEMINI_EMBEDDING_DIMS || 768);
