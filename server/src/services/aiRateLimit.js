@@ -83,6 +83,7 @@ async function checkAIRateLimit(userId, limit = Number(process.env.AI_DAILY_LIMI
  * @param {string} key
  * @param {number} limit
  * @param {number} dayMs
+ * @returns {{ allowed: boolean, remaining: number, limit: number }}
  */
 function memoryCheck(key, limit, dayMs) {
   const now = Date.now();
