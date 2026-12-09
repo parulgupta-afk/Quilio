@@ -85,6 +85,9 @@ const startServer = async () => {
   };
   process.on('SIGTERM', shutdown);
   process.on('SIGINT', shutdown);
+  process.on('unhandledRejection', (err) => {
+    logger.error('unhandled_rejection', { message: err?.message || String(err) });
+  });
 };
 
 startServer().catch((err) => {
