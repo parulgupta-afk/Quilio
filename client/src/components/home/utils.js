@@ -11,6 +11,7 @@ export function postHref(post) {
 
 /**
  * Estimate reading time in minutes at 200 words per minute.
+ * @param {object} post
  */
 export function readingMinutes(post) {
   const text = `${post?.title || ''} ${post?.excerpt || ''} ${post?.content || ''}`;
