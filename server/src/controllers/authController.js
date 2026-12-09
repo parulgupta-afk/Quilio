@@ -81,6 +81,7 @@ const register = async (req, res) => {
  * Authenticate an existing user by email and password and issue a JWT.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const login = async (req, res) => {
   try {
