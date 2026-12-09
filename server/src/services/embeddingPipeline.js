@@ -25,6 +25,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
  * @param {Array<*>} items
  * @param {number} limit
  * @param {Function} fn
+ * @returns {Promise<Array<*>>}
  */
 async function mapPool(items, limit, fn) {
   const results = new Array(items.length);
