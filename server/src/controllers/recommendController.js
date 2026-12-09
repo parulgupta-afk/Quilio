@@ -9,6 +9,7 @@ const { cosineSimilarity } = require('../services/aiService');
 /**
  * Average the embeddings of all chunks of a post to get a post-level vector.
  * @param {string} postId
+ * @returns {Promise<number[]|null>}
  */
 async function getPostEmbedding(postId) {
   const chunks = await EmbeddingChunk.find({ post: postId });
