@@ -163,6 +163,7 @@ const submitQuiz = async (req, res) => {
  * Fetch the authenticated user's past quiz attempts and scores.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const getMyProgress = async (req, res) => {
   try {
