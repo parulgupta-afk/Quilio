@@ -336,6 +336,9 @@ const getPostRevisions = async (req, res) => {
   }
 };
 
+/**
+ * Fetch published forks of a given post ID.
+ */
 const getPostForks = async (req, res) => {
   try {
     const forks = await Post.find({ forkedFrom: req.params.id, status: 'published' })
