@@ -44,6 +44,7 @@ async function mapPool(items, limit, fn) {
  * Chunk a post's content, generate embeddings, and replace stored chunks idempotently.
  * @param {string} postId
  * @param {string} content
+ * @returns {Promise<{ chunksCreated: number }>}
  */
 async function processPostEmbeddings(postId, content) {
   const post = await Post.findById(postId);
