@@ -22,6 +22,7 @@ const generateToken = (id) => {
  * Register a new user account and issue a JWT.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const register = async (req, res) => {
   try {
