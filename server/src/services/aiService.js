@@ -204,6 +204,7 @@ Assistant:`;
  * Compute cosine similarity between two numeric embedding vectors.
  * @param {number[]} vecA
  * @param {number[]} vecB
+ * @returns {number}
  */
 function cosineSimilarity(vecA, vecB) {
   if (!vecA || !vecB || vecA.length !== vecB.length) return 0;
