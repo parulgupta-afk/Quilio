@@ -87,6 +87,7 @@ const chatWithBlog = async (req, res) => {
  * Trigger embedding generation for a post by its ID.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const generatePostEmbeddings = async (req, res) => {
   try {
