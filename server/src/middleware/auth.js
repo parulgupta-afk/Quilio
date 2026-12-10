@@ -53,6 +53,7 @@ const protect = async (req, res, next) => {
  * @param {import('express').Request} req
  * @param {import('express').Response} res
  * @param {import('express').NextFunction} next
+ * @returns {Promise<void>}
  */
 const optionalAuth = async (req, res, next) => {
   try {
