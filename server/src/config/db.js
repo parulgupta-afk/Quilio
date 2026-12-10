@@ -5,6 +5,7 @@ const mongoose = require('mongoose');
 
 /**
  * Establish the MongoDB connection using MONGODB_URI.
+ * @returns {Promise<void>}
  */
 const connectDB = async () => {
   try {
