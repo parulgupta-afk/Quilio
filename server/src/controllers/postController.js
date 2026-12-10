@@ -28,6 +28,8 @@ function makeSlug(title) {
 // @route   POST /api/posts
 /**
  * Create a new post, record its initial revision, and optionally queue embeddings.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const createPost = async (req, res) => {
   try {
