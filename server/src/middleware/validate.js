@@ -15,6 +15,7 @@ function isNonEmptyString(v) {
 /**
  * Return Express middleware validating `req.body` fields against simple rules.
  * @param {Record<string, string|{type: string, min?: number}>} rules
+ * @returns {import('express').RequestHandler}
  */
 function validateBody(rules) {
   return (req, res, next) => {
