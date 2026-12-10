@@ -164,6 +164,7 @@ async function retrieveAtlas(postId, queryEmbedding, topK, minScore, filterWeak)
  * @param {number[]} queryEmbedding
  * @param {number} [topK=4]
  * @param {object} [options={}]
+ * @returns {Promise<Array<object>>}
  */
 async function retrieveRelevantChunks(postId, queryEmbedding, topK = 4, options = {}) {
   const minScore = options.minScore ?? DEFAULT_MIN_SCORE;
