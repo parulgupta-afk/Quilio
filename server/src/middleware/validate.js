@@ -5,6 +5,8 @@
 
 /**
  * Return true if the value is a string with non-whitespace characters.
+ * @param {unknown} v
+ * @returns {boolean}
  */
 function isNonEmptyString(v) {
   return typeof v === 'string' && v.trim().length > 0;
