@@ -64,6 +64,9 @@ const startServer = async () => {
   app.set('io', io);
   global.io = io;
 
+  server.keepAliveTimeout = 65000;
+  server.headersTimeout = 66000;
+
   server.listen(PORT, () => {
     logger.info('server_listen', { port: PORT, env: process.env.NODE_ENV || 'development' });
   });
