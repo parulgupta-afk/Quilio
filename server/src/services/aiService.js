@@ -443,6 +443,7 @@ Rules:
 /**
  * Generate or refine post content with Gemini writing assistance.
  * @param {{ mode: string, title?: string, draft?: string, userMessage?: string, history?: Array<object> }} options
+ * @returns {Promise<object>}
  */
 async function writeWithAI({ mode, title, draft, userMessage, history = [] }) {
   try {
