@@ -140,6 +140,7 @@ const login = async (req, res) => {
  * Return the currently authenticated user's profile.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const getMe = async (req, res) => {
   try {
