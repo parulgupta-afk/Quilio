@@ -78,6 +78,8 @@ const followUser = async (req, res) => {
 // @route   DELETE /api/social/follow/:userId
 /**
  * Unfollow a user and update follower counts.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const unfollowUser = async (req, res) => {
   try {
