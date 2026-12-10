@@ -68,6 +68,9 @@ const createPost = async (req, res) => {
 // @route   GET /api/posts
 /**
  * Fetch paginated published posts with optional tag, author, or sort filters.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const getPosts = async (req, res) => {
   try {
