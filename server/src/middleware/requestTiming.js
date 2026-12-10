@@ -3,6 +3,7 @@ const logger = require('../utils/logger');
 /**
  * Attach timing for expensive AI routes without logging bodies.
  * @param {string} routeName
+ * @returns {import('express').RequestHandler}
  */
 function aiTiming(routeName) {
   return (req, res, next) => {
