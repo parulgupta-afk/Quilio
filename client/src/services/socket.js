@@ -52,6 +52,8 @@ export function connectSocket(token) {
     path: '/socket.io',
     auth: { token },
     transports: ['websocket', 'polling'],
+    reconnectionAttempts: 5,
+    reconnectionDelay: 2000,
   });
   return socket;
 }
