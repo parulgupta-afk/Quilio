@@ -4,6 +4,7 @@
 /**
  * Return the canonical client route path for a post.
  * @param {object} post
+ * @returns {string}
  */
 export function postHref(post) {
   return post?.slug ? `/post/${post.slug}` : `/post/${post?._id}`;
