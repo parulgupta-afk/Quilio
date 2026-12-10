@@ -115,6 +115,7 @@ async function processPostEmbeddings(postId, content) {
  * @param {number} topK
  * @param {number} minScore
  * @param {boolean} filterWeak
+ * @returns {Promise<Array<object>>}
  */
 async function retrieveInApp(postId, queryEmbedding, topK, minScore, filterWeak) {
   const chunks = await EmbeddingChunk.find({ post: postId }).lean();
