@@ -5,6 +5,8 @@ import { Link } from 'react-router-dom';
 
 /**
  * Build a plain-text excerpt from a post's summary or markdown content.
+ * @param {object} post
+ * @param {number} [max=110]
  */
 function excerptOf(post, max = 110) {
   const raw = (post?.excerpt || post?.content || '')
