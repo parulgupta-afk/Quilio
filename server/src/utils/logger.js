@@ -6,6 +6,7 @@
  * @param {'info'|'warn'|'error'} level
  * @param {string} event
  * @param {Record<string, unknown>} [meta={}]
+ * @returns {void}
  */
 function log(level, event, meta = {}) {
   const safe = { ...meta };
