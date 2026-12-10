@@ -159,6 +159,7 @@ const getMe = async (req, res) => {
  * Authenticate or register a user via Google Identity Services token.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const googleLogin = async (req, res) => {
   try {
