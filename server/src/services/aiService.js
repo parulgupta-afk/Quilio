@@ -136,6 +136,7 @@ function chunkText(text, maxChunkSize = 500) {
  * @param {string} question
  * @param {Array<object>} contextChunks
  * @param {Array<object>} [conversationHistory=[]]
+ * @returns {Promise<object>}
  */
 async function chatWithPost(question, contextChunks, conversationHistory = []) {
   try {
