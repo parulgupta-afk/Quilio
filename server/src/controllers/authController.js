@@ -281,6 +281,7 @@ const googleLogin = async (req, res) => {
  * Log in as the seeded demo user (disabled in production).
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const demoLogin = async (req, res) => {
   try {
