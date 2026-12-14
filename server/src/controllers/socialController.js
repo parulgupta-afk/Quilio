@@ -81,6 +81,7 @@ const followUser = async (req, res) => {
  * Unfollow a user and update follower counts.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const unfollowUser = async (req, res) => {
   try {
