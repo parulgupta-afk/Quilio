@@ -61,6 +61,7 @@ export function connectSocket(token) {
 
 /**
  * Disconnect and clear the active Socket.IO client instance.
+ * @returns {void}
  */
 export function disconnectSocket() {
   if (socket) {
