@@ -118,6 +118,7 @@ const unfollowUser = async (req, res) => {
  * Like a post and notify the author.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const likePost = async (req, res) => {
   try {
