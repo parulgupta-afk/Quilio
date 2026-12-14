@@ -31,6 +31,7 @@ function makeSlug(title) {
  * Create a new post, record its initial revision, and optionally queue embeddings.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const createPost = async (req, res) => {
   try {
