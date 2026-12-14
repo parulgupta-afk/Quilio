@@ -37,6 +37,7 @@ export function getSocketUrl() {
 /**
  * Connect (or reuse) the authenticated Socket.IO client instance.
  * @param {string} token
+ * @returns {import('socket.io-client').Socket|null}
  */
 export function connectSocket(token) {
   if (!token) return null;
