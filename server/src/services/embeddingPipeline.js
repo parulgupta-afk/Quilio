@@ -18,6 +18,7 @@ const CONCURRENCY = 3;
 /**
  * Promise-based delay helper for rate-limit retries.
  * @param {number} ms
+ * @returns {Promise<void>}
  */
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
