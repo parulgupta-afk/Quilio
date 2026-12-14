@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
  * MagicUI-style overlapping avatar stack (no external deps).
  * avatarUrls: { imageUrl?, name?, profileUrl? }[]
  * @param {{ avatarUrls?: Array<object>, numPeople?: number, size?: number, className?: string }} props
+ * @returns {JSX.Element}
  */
 export default function AvatarCircles({
   avatarUrls = [],
