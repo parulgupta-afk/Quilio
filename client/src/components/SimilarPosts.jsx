@@ -8,6 +8,7 @@ import api from '../services/api';
 /**
  * Render semantically similar posts for a given post ID.
  * @param {{ postId: string }} props
+ * @returns {JSX.Element|null}
  */
 export default function SimilarPosts({ postId }) {
   const [posts, setPosts] = useState([]);
