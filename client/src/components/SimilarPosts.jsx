@@ -5,6 +5,10 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import api from '../services/api';
 
+/**
+ * Render semantically similar posts for a given post ID.
+ * @param {{ postId: string }} props
+ */
 export default function SimilarPosts({ postId }) {
   const [posts, setPosts] = useState([]);
   useEffect(() => {
