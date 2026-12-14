@@ -48,6 +48,7 @@ function isOriginAllowed(origin) {
   return false;
 }
 
+/** Express CORS middleware options with origin validation and credentials support. */
 const corsOptions = {
   origin: (origin, callback) => {
     if (isOriginAllowed(origin)) {
