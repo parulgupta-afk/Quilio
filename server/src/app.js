@@ -80,7 +80,9 @@ app.use((req, res) => {
 
 app.use((err, req, res, next) => {
   console.error(err.stack || err.message);
-  const status = err.statusCode || err.status || 500;
+  const status = err.code === 'LIMIT_FILE_SIZE' || err.name === 'MulterError'
+    ? 400
+    : (err.statusCode || err.status || 500);
   const isProd = process.env.NODE_ENV === 'production';
   res.status(status).json({
     message: status === 500 && isProd ? 'Internal Server Error' : (err.message || 'Internal Server Error'),
