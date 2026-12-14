@@ -136,6 +136,7 @@ async function retrieveInApp(postId, queryEmbedding, topK, minScore, filterWeak)
  * @param {number} topK
  * @param {number} minScore
  * @param {boolean} filterWeak
+ * @returns {Promise<Array<object>|null>}
  */
 async function retrieveAtlas(postId, queryEmbedding, topK, minScore, filterWeak) {
   try {
