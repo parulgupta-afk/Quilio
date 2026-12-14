@@ -25,6 +25,7 @@ export function readingMinutes(post) {
  * Strip markdown/HTML and truncate post text to a clean excerpt.
  * @param {object} post
  * @param {number} [max=140]
+ * @returns {string}
  */
 export function cleanExcerpt(post, max = 140) {
   const raw = (post?.excerpt || post?.content || '')
