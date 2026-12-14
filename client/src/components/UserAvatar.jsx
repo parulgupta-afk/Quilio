@@ -2,6 +2,7 @@ import { getInitials } from '../constants/avatars';
 
 /**
  * Unified avatar display — image URL or initials fallback.
+ * @param {{ src?: string, name?: string, size?: number, className?: string, onClick?: Function, title?: string }} props
  */
 export default function UserAvatar({
   src,
