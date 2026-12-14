@@ -75,6 +75,7 @@ userSchema.pre('save', async function (next) {
 /**
  * Compare a plaintext candidate password against the user's stored hash.
  * @param {string} candidatePassword
+ * @returns {Promise<boolean>}
  */
 userSchema.methods.comparePassword = async function (candidatePassword) {
   if (!this.passwordHash) return false;
