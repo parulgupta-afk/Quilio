@@ -12,6 +12,7 @@ const storage = multer.memoryStorage();
  * @param {import('express').Request} req
  * @param {Express.Multer.File} file
  * @param {import('multer').FileFilterCallback} cb
+ * @returns {void}
  */
 const fileFilter = (req, file, cb) => {
   const allowedTypes = /jpeg|jpg|png|gif|webp/;
