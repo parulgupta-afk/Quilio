@@ -10,6 +10,7 @@ const { processPostEmbeddings } = require('../services/embeddingPipeline');
 /**
  * Generate a URL-safe unique slug from a post title.
  * @param {string} title
+ * @returns {string}
  */
 function makeSlug(title) {
   return (
