@@ -12,6 +12,7 @@ const {
 
 /**
  * Lazily initialize and return the GoogleGenerativeAI client instance.
+ * @returns {GoogleGenerativeAI}
  */
 function getGenAI() {
   const key = process.env.GEMINI_API_KEY;
