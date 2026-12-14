@@ -119,6 +119,8 @@ const getPosts = async (req, res) => {
 // @route   GET /api/posts/:slug
 /**
  * Fetch a single post by slug, including author info and user interaction state.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const getPostBySlug = async (req, res) => {
   try {
