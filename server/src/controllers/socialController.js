@@ -176,6 +176,7 @@ const likePost = async (req, res) => {
  * Remove a user's like from a post and decrement the like counter.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const unlikePost = async (req, res) => {
   try {
