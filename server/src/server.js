@@ -61,6 +61,10 @@ const startServer = async () => {
     logger.info('socket_connected', { userId: socket.userId });
   });
 
+  io.engine.on('connection_error', (err) => {
+    logger.warn('socket_engine_error', { code: err.code, message: err.message });
+  });
+
   app.set('io', io);
   global.io = io;
 
