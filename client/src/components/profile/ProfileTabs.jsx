@@ -6,6 +6,10 @@ const TABS = [
   { id: 'about', label: 'About' },
 ];
 
+/**
+ * Render tab buttons for switching between profile posts and about view.
+ * @param {{ active: string, onChange: Function, postCount?: number }} props
+ */
 export default function ProfileTabs({ active, onChange, postCount = 0 }) {
   return (
     <div className="profile-tabs" role="tablist" aria-label="Profile sections">
