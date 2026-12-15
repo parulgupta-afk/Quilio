@@ -8,6 +8,7 @@ import { postHref, readingMinutes } from './utils';
 /**
  * Render top-ranked posts sorted by likes and weighted comments.
  * @param {{ posts?: Array<object> }} props
+ * @returns {JSX.Element|null}
  */
 export default function TrendingPosts({ posts }) {
   if (!posts?.length) return null;
