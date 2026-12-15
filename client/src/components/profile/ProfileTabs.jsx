@@ -9,6 +9,7 @@ const TABS = [
 /**
  * Render tab buttons for switching between profile posts and about view.
  * @param {{ active: string, onChange: Function, postCount?: number }} props
+ * @returns {JSX.Element}
  */
 export default function ProfileTabs({ active, onChange, postCount = 0 }) {
   return (
