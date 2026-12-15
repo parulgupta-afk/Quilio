@@ -273,6 +273,7 @@ const updatePost = async (req, res) => {
  * Delete a post and its associated revisions if requested by the author.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const deletePost = async (req, res) => {
   try {
