@@ -3,6 +3,10 @@
  */
 import { Link } from 'react-router-dom';
 
+/**
+ * Render an empty-state prompt when a profile has no posts yet.
+ * @param {{ isSelf?: boolean }} props
+ */
 export default function ProfileEmptyState({ isSelf }) {
   return (
     <div className="profile-empty">
