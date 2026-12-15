@@ -3,6 +3,10 @@
  */
 import KnowledgePostCard from './KnowledgePostCard';
 
+/**
+ * Render the latest community posts section with loading and empty states.
+ * @param {{ posts?: Array<object>, loading?: boolean }} props
+ */
 export default function LatestPosts({ posts, loading }) {
   return (
     <section className="qh-section" id="latest">
