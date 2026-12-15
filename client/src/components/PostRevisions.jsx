@@ -3,6 +3,7 @@ import api from '../services/api';
 
 /**
  * Owner-only revision list with restore.
+ * @param {{ postId: string }} props
  */
 export default function PostRevisions({ postId }) {
   const [revisions, setRevisions] = useState([]);
