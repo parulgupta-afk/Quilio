@@ -7,6 +7,10 @@ import UserAvatar from '../UserAvatar';
 import AvatarCircles from '../AvatarCircles';
 import AvatarDropdownMenu from './AvatarDropdownMenu';
 
+/**
+ * Render user profile banner, avatar, bio, stats, and follow/edit actions.
+ * @param {object} props
+ */
 export default function ProfileHeader({
   profile,
   isSelf,
