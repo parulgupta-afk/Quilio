@@ -5,6 +5,7 @@ import { Link } from 'react-router-dom';
 
 /**
  * Render the landing hero banner with CTA links.
+ * @returns {JSX.Element}
  */
 export default function HeroSection() {
   return (
