@@ -3,6 +3,9 @@
  */
 import { Link } from 'react-router-dom';
 
+/**
+ * Render the landing hero banner with CTA links.
+ */
 export default function HeroSection() {
   return (
     <section className="qh-hero">
