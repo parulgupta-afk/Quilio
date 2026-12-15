@@ -3,6 +3,10 @@
  */
 import KnowledgePostCard from './KnowledgePostCard';
 
+/**
+ * Render featured posts grid when posts are available.
+ * @param {{ posts?: Array<object> }} props
+ */
 export default function FeaturedPosts({ posts }) {
   if (!posts?.length) return null;
   return (
