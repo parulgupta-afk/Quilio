@@ -3,6 +3,7 @@
  */
 /**
  * Render loading skeleton placeholders for the profile view.
+ * @returns {JSX.Element}
  */
 export default function ProfileSkeleton() {
   return (
