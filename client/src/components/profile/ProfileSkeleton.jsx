@@ -1,6 +1,9 @@
 /**
  * Loading skeleton placeholder for the user profile page.
  */
+/**
+ * Render loading skeleton placeholders for the profile view.
+ */
 export default function ProfileSkeleton() {
   return (
     <div className="profile-skeleton">
