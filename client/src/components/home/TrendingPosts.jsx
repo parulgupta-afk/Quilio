@@ -5,6 +5,10 @@ import { Link } from 'react-router-dom';
 import UserAvatar from '../UserAvatar';
 import { postHref, readingMinutes } from './utils';
 
+/**
+ * Render top-ranked posts sorted by likes and weighted comments.
+ * @param {{ posts?: Array<object> }} props
+ */
 export default function TrendingPosts({ posts }) {
   if (!posts?.length) return null;
   const ranked = [...posts]
