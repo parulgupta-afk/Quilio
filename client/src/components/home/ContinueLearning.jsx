@@ -3,6 +3,10 @@
  */
 import { Link } from 'react-router-dom';
 
+/**
+ * Render deduplicated recent quiz attempts so users can resume learning.
+ * @param {{ attempts?: Array<object> }} props
+ */
 export default function ContinueLearning({ attempts }) {
   if (!attempts?.length) return null;
 
