@@ -273,6 +273,7 @@ const removeBookmark = async (req, res) => {
  * Add a comment or reply to a post and notify the relevant user.
  * @param {import('express').Request} req
  * @param {import('express').Response} res
+ * @returns {Promise<void>}
  */
 const addComment = async (req, res) => {
   try {
