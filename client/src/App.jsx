@@ -17,6 +17,8 @@ class ChunkErrorBoundary extends Component {
     const isChunkError =
       message.includes('Failed to fetch dynamically imported module') ||
       message.includes('Expected a JavaScript-or-Wasm module script') ||
+      message.includes('Importing a module script failed') ||
+      message.includes('error loading dynamically imported module') ||
       error?.name === 'ChunkLoadError';
 
     if (isChunkError) {
