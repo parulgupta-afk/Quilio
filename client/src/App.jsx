@@ -5,6 +5,7 @@ import { Component, lazy, Suspense } from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
 import useAuthStore from './store/authStore';
 
+/** Error boundary that reloads once when lazy-loaded route chunks fail after a deploy. */
 class ChunkErrorBoundary extends Component {
   state = { hasError: false };
 
