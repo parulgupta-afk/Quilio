@@ -10,6 +10,11 @@ import api from '../services/api';
 const MAX_BYTES = 5 * 1024 * 1024;
 const ALLOWED = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
 
+/**
+ * Render the modal dialog for editing user profile details.
+ * @param {object} props
+ * @returns {JSX.Element}
+ */
 export default function EditProfileModal({
   open,
   onClose,
