@@ -24,6 +24,11 @@ const NAV = [
 /**
  * Shared Agndex-style shell for Home + Dashboard so both pages match.
  */
+/**
+ * Render the authenticated workspace shell with sidebar navigation.
+ * @param {{ title?: string, subtitle?: string, actions?: any, children?: any }} props
+ * @returns {JSX.Element}
+ */
 export default function WorkspaceShell({ title, subtitle, actions, children }) {
   const { user, logout } = useAuthStore();
   const location = useLocation();
