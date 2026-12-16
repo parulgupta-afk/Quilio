@@ -13,6 +13,11 @@ const SUGGESTIONS = [
   'Quiz me on the main ideas',
 ];
 
+/**
+ * Render the interactive RAG chat drawer for a specific post.
+ * @param {{ postId: string }} props
+ * @returns {JSX.Element}
+ */
 export default function ChatWithPost({ postId }) {
   const { isAuthenticated } = useAuthStore();
   const [isOpen, setIsOpen] = useState(false);
