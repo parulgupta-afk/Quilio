@@ -173,6 +173,10 @@ function SlideVisual({ type }) {
  * Left-panel showcase only. No auth logic.
  * Pointer events isolated to this panel (dots/arrows only).
  */
+/**
+ * Render the interactive feature carousel on the login/register screen.
+ * @returns {JSX.Element}
+ */
 export default function LoginShowcase() {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
