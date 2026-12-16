@@ -7,6 +7,10 @@ import useAuthStore from '../store/authStore';
 import Auth11 from '../components/auth/Auth11';
 import api from '../services/api';
 
+/**
+ * Render the user login page with email/password and demo sign-in.
+ * @returns {JSX.Element}
+ */
 export default function Login() {
   const { login, googleLogin, isLoading, error, clearError } = useAuthStore();
   const navigate = useNavigate();
