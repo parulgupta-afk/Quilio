@@ -14,6 +14,11 @@ const FALLBACK = [
   'Productivity',
 ];
 
+/**
+ * Render clickable topic tag pills for browsing posts by subject.
+ * @param {{ tags?: string[] }} props
+ * @returns {JSX.Element}
+ */
 export default function ExploreTopics({ tags = [] }) {
   const topics = tags.length
     ? tags.slice(0, 12).map((t) => ({ name: t.tag || t, count: t.count }))
