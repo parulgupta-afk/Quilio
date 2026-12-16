@@ -66,6 +66,10 @@ function ContextBadge({ postTitle }) {
   );
 }
 
+/**
+ * Render the interactive learning page with summary, flashcards, and quiz.
+ * @returns {JSX.Element}
+ */
 export default function LearnThis() {
   const { postId } = useParams();
   const navigate = useNavigate();
