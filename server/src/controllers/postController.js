@@ -297,6 +297,8 @@ const deletePost = async (req, res) => {
 
 /**
  * Create an editable fork of an existing published post with lineage tracking.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const forkPost = async (req, res) => {
   try {
