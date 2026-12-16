@@ -83,7 +83,8 @@ app.use((err, req, res, next) => {
   const status =
     err.code === 'LIMIT_FILE_SIZE' ||
     err.name === 'MulterError' ||
-    err.name === 'CastError'
+    err.name === 'CastError' ||
+    err.name === 'ValidationError'
       ? 400
       : (err.statusCode || err.status || 500);
   const isProd = process.env.NODE_ENV === 'production';
