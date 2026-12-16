@@ -24,6 +24,10 @@ const FEATURES = [
   },
 ];
 
+/**
+ * Render the AI knowledge features section on the home feed.
+ * @returns {JSX.Element}
+ */
 export default function AIKnowledgeSection() {
   return (
     <section className="qh-section">
