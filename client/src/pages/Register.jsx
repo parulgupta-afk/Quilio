@@ -6,6 +6,10 @@ import { useNavigate } from 'react-router-dom';
 import useAuthStore from '../store/authStore';
 import Auth11 from '../components/auth/Auth11';
 
+/**
+ * Render the account registration page.
+ * @returns {JSX.Element}
+ */
 export default function Register() {
   const { register, googleLogin, isLoading, error, clearError } = useAuthStore();
   const navigate = useNavigate();
