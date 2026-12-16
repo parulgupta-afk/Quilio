@@ -19,6 +19,11 @@ function excerptOf(post, max = 110) {
   return `${raw.slice(0, max)}…`;
 }
 
+/**
+ * Render a compact post card on a user's profile page.
+ * @param {{ post: object }} props
+ * @returns {JSX.Element}
+ */
 export default function ProfilePostCard({ post }) {
   const href = post.slug ? `/post/${post.slug}` : `/post/${post._id}`;
   const excerpt = excerptOf(post);
