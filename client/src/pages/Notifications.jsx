@@ -6,6 +6,10 @@ import { Link } from 'react-router-dom';
 import api from '../services/api';
 import Layout from '../components/Layout';
 
+/**
+ * Render the notifications feed with mark-as-read actions.
+ * @returns {JSX.Element}
+ */
 export default function Notifications() {
   const [items, setItems] = useState([]);
   const [unread, setUnread] = useState(0);
