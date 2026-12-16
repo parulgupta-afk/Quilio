@@ -6,6 +6,10 @@ import { useNavigate } from 'react-router-dom';
 
 const COLORS = ['#c0c1ff', '#a855f7', '#818cf8', '#f7c6a4', '#e2e2e9'];
 
+/**
+ * Render the animated boot splash screen on initial launch.
+ * @returns {JSX.Element}
+ */
 export default function BootSplash() {
   const canvasRef = useRef(null);
   const navigate = useNavigate();
