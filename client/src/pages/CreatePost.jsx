@@ -15,6 +15,10 @@ const MODES = [
   { id: 'rewrite', label: 'Rewrite', icon: 'restart_alt', hint: 'Clearer full draft' },
 ];
 
+/**
+ * Render the post creation and editing page with markdown preview and AI assist.
+ * @returns {JSX.Element}
+ */
 export default function CreatePost() {
   const [title, setTitle] = useState('');
   const [content, setContent] = useState('');
