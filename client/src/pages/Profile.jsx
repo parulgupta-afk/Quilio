@@ -14,6 +14,10 @@ import ProfilePostCard from '../components/profile/ProfilePostCard';
 import ProfileEmptyState from '../components/profile/ProfileEmptyState';
 import ProfileSkeleton from '../components/profile/ProfileSkeleton';
 
+/**
+ * Render the user profile page with posts, bio, and follow controls.
+ * @returns {JSX.Element}
+ */
 export default function Profile() {
   const { id } = useParams();
   const { user: me, isAuthenticated, logout, updateUser } = useAuthStore();
