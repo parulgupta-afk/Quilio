@@ -348,6 +348,8 @@ const getComments = async (req, res) => {
 // @route   DELETE /api/social/comment/:commentId
 /**
  * Delete a comment authored by the current user and decrement the post comment count.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
  */
 const deleteComment = async (req, res) => {
   try {
