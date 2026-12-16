@@ -7,6 +7,10 @@ import api from '../services/api';
 import useAuthStore from '../store/authStore';
 import WorkspaceShell from '../components/workspace/WorkspaceShell';
 
+/**
+ * Render the author dashboard for managing drafts and published posts.
+ * @returns {JSX.Element}
+ */
 export default function Dashboard() {
   const { user } = useAuthStore();
   const [posts, setPosts] = useState([]);
