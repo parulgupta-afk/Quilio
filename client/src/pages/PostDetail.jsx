@@ -10,6 +10,10 @@ import ChatWithPost from '../components/ChatWithPost';
 import SimilarPosts from '../components/SimilarPosts';
 import PostRevisions from '../components/PostRevisions';
 
+/**
+ * Render the full article view with comments, forks, revisions, and RAG chat.
+ * @returns {JSX.Element}
+ */
 export default function PostDetail() {
   const { slug } = useParams();
   const { isAuthenticated, user } = useAuthStore();
