@@ -136,7 +136,7 @@ const useAuthStore = create(
         }
       },
 
-      // Logout
+      /** Clear persisted auth state and log the user out. */
       logout: () => {
         try {
           localStorage.removeItem('quilio-auth');
