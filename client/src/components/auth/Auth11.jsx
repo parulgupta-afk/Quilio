@@ -34,6 +34,11 @@ let gsiCredentialHandler = null;
 const containerVariantsMotion = containerVariants;
 const itemVariantsMotion = itemVariants;
 
+/**
+ * Render the split-screen authentication form and showcase layout.
+ * @param {object} props
+ * @returns {JSX.Element}
+ */
 export default function Auth11({
   mode = 'login',
   onSubmit,
