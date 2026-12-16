@@ -14,6 +14,10 @@ const FeatureIcon = ({ children }) => (
   <span className="q-intro-feature-icon" aria-hidden="true">{children}</span>
 );
 
+/**
+ * Render the public welcome landing page.
+ * @returns {JSX.Element}
+ */
 export default function Welcome() {
   const { isAuthenticated } = useAuthStore();
   const navigate = useNavigate();
