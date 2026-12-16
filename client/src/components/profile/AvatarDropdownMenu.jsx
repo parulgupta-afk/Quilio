@@ -12,6 +12,11 @@ const ALLOWED = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
 /**
  * Avatar chooser dropdown — works controlled (open + onToggle) or uncontrolled.
  */
+/**
+ * Render the profile avatar dropdown menu for preset selection and uploads.
+ * @param {object} props
+ * @returns {JSX.Element}
+ */
 export default function AvatarDropdownMenu({
   currentAvatar = '',
   userName = '',
