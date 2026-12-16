@@ -8,6 +8,11 @@ import useAuthStore from '../../store/authStore';
 import UserAvatar from '../UserAvatar';
 import { postHref, readingMinutes, cleanExcerpt, categoryLabel } from './utils';
 
+/**
+ * Render a knowledge post card with bookmark and engagement actions.
+ * @param {{ post: object, variant?: string }} props
+ * @returns {JSX.Element}
+ */
 export default function KnowledgePostCard({ post, variant = 'default' }) {
   const { isAuthenticated } = useAuthStore();
   const [bookmarked, setBookmarked] = useState(!!post.isBookmarked);
