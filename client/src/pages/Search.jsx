@@ -6,6 +6,10 @@ import { Link, useSearchParams } from 'react-router-dom';
 import api from '../services/api';
 import Layout from '../components/Layout';
 
+/**
+ * Render the keyword search page for discovering posts and authors.
+ * @returns {JSX.Element}
+ */
 export default function Search() {
   const [searchParams, setSearchParams] = useSearchParams();
   const qParam = searchParams.get('q') || '';
