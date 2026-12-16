@@ -6,6 +6,10 @@ import { Link } from 'react-router-dom';
 import api from '../services/api';
 import Layout from '../components/Layout';
 
+/**
+ * Render the learning progress page showing past quiz attempts and scores.
+ * @returns {JSX.Element}
+ */
 export default function Progress() {
   const [attempts, setAttempts] = useState([]);
   const [loading, setLoading] = useState(true);
