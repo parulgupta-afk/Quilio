@@ -28,6 +28,11 @@ const QuilioEmblem = ({ size = 32 }) => (
   </svg>
 );
 
+/**
+ * Render the main application layout with header, socket connection, and footer.
+ * @param {{ children?: any }} props
+ * @returns {JSX.Element}
+ */
 export default function Layout({ children }) {
   const { isAuthenticated, user, logout, token } = useAuthStore();
   const [toast, setToast] = useState(null);
