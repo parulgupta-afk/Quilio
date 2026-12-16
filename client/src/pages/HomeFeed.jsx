@@ -14,6 +14,10 @@ import ExploreTopics from '../components/home/ExploreTopics';
 import TrendingPosts from '../components/home/TrendingPosts';
 import LatestPosts from '../components/home/LatestPosts';
 
+/**
+ * Render the authenticated home feed with featured, trending, and latest posts.
+ * @returns {JSX.Element}
+ */
 export default function HomeFeed() {
   const { isAuthenticated } = useAuthStore();
   const [posts, setPosts] = useState([]);
