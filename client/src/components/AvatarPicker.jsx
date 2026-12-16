@@ -12,6 +12,11 @@ const ALLOWED = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
 /**
  * Avatar Picker dialog with dropdown menu selection, visual presets, and custom upload.
  */
+/**
+ * Render the avatar picker modal for selecting presets or uploading an image.
+ * @param {object} props
+ * @returns {JSX.Element}
+ */
 export default function AvatarPicker({
   open,
   onClose,
