@@ -1,5 +1,6 @@
 /**
  * Post model storing articles, metadata, fork lineage, and engagement counters.
+ * @module models/Post
  */
 const mongoose = require('mongoose');
 
