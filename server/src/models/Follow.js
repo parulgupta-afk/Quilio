@@ -1,5 +1,6 @@
 /**
  * Follow model tracking follower-to-following user relationships.
+ * @module models/Follow
  */
 const mongoose = require('mongoose');
 
