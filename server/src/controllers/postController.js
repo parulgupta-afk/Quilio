@@ -1,6 +1,7 @@
 /**
  * Post controller handling CRUD, forking, revisions, and version restoration.
  */
+const mongoose = require('mongoose');
 const Post = require('../models/Post');
 const PostRevision = require('../models/PostRevision');
 const Like = require('../models/Like');
@@ -51,7 +52,9 @@ const createPost = async (req, res) => {
     });
 
     if (post.status === 'published') {
-      processPostEmbeddings(post._id, post.content);
+      Promise.resolve(processPostEmbeddings(post._id, post.content)).catch((e) =>
+        console.warn('Embedding pipeline error:', e.message)
+      );
     }
 
     const populatedPost = await Post.findById(post._id).populate(
@@ -195,6 +198,9 @@ const getMyPosts = async (req, res) => {
  */
 const getPostsByAuthor = async (req, res) => {
   try {
+    if (!mongoose.Types.ObjectId.isValid(req.params.userId)) {
+      return res.status(400).json({ message: 'Invalid user ID' });
+    }
     const posts = await Post.find({
       author: req.params.userId,
       status: 'published',
@@ -218,6 +224,9 @@ const getPostsByAuthor = async (req, res) => {
  */
 const updatePost = async (req, res) => {
   try {
+    if (!mongoose.Types.ObjectId.isValid(req.params.id)) {
+      return res.status(400).json({ message: 'Invalid post ID' });
+    }
     const post = await Post.findById(req.params.id);
 
     if (!post) {
@@ -257,7 +266,9 @@ const updatePost = async (req, res) => {
     await updatedPost.populate('author', 'name avatarUrl');
 
     if (updatedPost.status === 'published' && (contentChanged || !wasPublished)) {
-      processPostEmbeddings(updatedPost._id, updatedPost.content);
+      Promise.resolve(processPostEmbeddings(updatedPost._id, updatedPost.content)).catch((e) =>
+        console.warn('Embedding pipeline error:', e.message)
+      );
     }
 
     res.status(200).json(updatedPost);
@@ -277,6 +288,9 @@ const updatePost = async (req, res) => {
  */
 const deletePost = async (req, res) => {
   try {
+    if (!mongoose.Types.ObjectId.isValid(req.params.id)) {
+      return res.status(400).json({ message: 'Invalid post ID' });
+    }
     const post = await Post.findById(req.params.id);
 
     if (!post) {
@@ -302,6 +316,9 @@ const deletePost = async (req, res) => {
  */
 const forkPost = async (req, res) => {
   try {
+    if (!mongoose.Types.ObjectId.isValid(req.params.id)) {
+      return res.status(400).json({ message: 'Invalid post ID' });
+    }
     const source = await Post.findById(req.params.id).populate('author', 'name');
     if (!source) return res.status(404).json({ message: 'Post not found' });
     if (source.status !== 'published' && source.author._id.toString() !== req.user._id.toString()) {
@@ -335,6 +352,9 @@ const forkPost = async (req, res) => {
  */
 const getPostRevisions = async (req, res) => {
   try {
+    if (!mongoose.Types.ObjectId.isValid(req.params.id)) {
+      return res.status(400).json({ message: 'Invalid post ID' });
+    }
     const post = await Post.findById(req.params.id);
     if (!post) return res.status(404).json({ message: 'Post not found' });
     if (post.author.toString() !== req.user._id.toString()) {
@@ -356,6 +376,9 @@ const getPostRevisions = async (req, res) => {
  */
 const getPostForks = async (req, res) => {
   try {
+    if (!mongoose.Types.ObjectId.isValid(req.params.id)) {
+      return res.status(400).json({ message: 'Invalid post ID' });
+    }
     const forks = await Post.find({ forkedFrom: req.params.id, status: 'published' })
       .populate('author', 'name avatarUrl')
       .sort({ createdAt: -1 })
@@ -373,6 +396,12 @@ const getPostForks = async (req, res) => {
  */
 const restoreRevision = async (req, res) => {
   try {
+    if (
+      !mongoose.Types.ObjectId.isValid(req.params.id) ||
+      !mongoose.Types.ObjectId.isValid(req.params.revisionId)
+    ) {
+      return res.status(400).json({ message: 'Invalid post or revision ID' });
+    }
     const post = await Post.findById(req.params.id);
     if (!post) return res.status(404).json({ message: 'Post not found' });
     if (post.author.toString() !== req.user._id.toString()) {
@@ -403,7 +432,9 @@ const restoreRevision = async (req, res) => {
     if (post.status === 'published') {
       try {
         const { processPostEmbeddings } = require('../services/embeddingPipeline');
-        processPostEmbeddings(post._id, post.content);
+        Promise.resolve(processPostEmbeddings(post._id, post.content)).catch((e) =>
+          console.warn('Embedding pipeline error:', e.message)
+        );
       } catch (_) {}
     }
 
