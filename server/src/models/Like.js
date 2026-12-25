@@ -1,5 +1,6 @@
 /**
  * Like model tracking unique user likes per post.
+ * @module models/Like
  */
 const mongoose = require('mongoose');
 
