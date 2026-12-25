@@ -1,5 +1,6 @@
 /**
  * Quiz model storing AI-generated study guides, flashcards, and questions per post.
+ * @module models/Quiz
  */
 const mongoose = require('mongoose');
 
