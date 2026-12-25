@@ -1,6 +1,7 @@
 /**
  * Notification controller handling retrieval and read-state updates.
  */
+const mongoose = require('mongoose');
 const Notification = require('../models/Notification');
 
 // @desc    Get my notifications
@@ -43,6 +44,9 @@ const getNotifications = async (req, res) => {
  */
 const markAsRead = async (req, res) => {
   try {
+    if (!mongoose.Types.ObjectId.isValid(req.params.id)) {
+      return res.status(400).json({ message: 'Invalid notification ID' });
+    }
     const notification = await Notification.findOneAndUpdate(
       { _id: req.params.id, recipient: req.user._id },
       { read: true },
