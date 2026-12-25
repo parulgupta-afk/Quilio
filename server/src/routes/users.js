@@ -1,5 +1,6 @@
 /**
  * User profile routes for viewing and updating user details.
+ * @module routes/users
  */
 const express = require('express');
 const router = express.Router();
