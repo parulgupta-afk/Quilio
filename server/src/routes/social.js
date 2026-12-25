@@ -1,5 +1,6 @@
 /**
  * Social interaction routes for follows, likes, bookmarks, and comments.
+ * @module routes/social
  */
 const express = require('express');
 const router = express.Router();
