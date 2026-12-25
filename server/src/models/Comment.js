@@ -1,5 +1,6 @@
 /**
  * Comment model supporting nested replies on posts.
+ * @module models/Comment
  */
 const mongoose = require('mongoose');
 
