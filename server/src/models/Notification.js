@@ -1,5 +1,6 @@
 /**
  * Notification model for follow, like, comment, reply, and quiz events.
+ * @module models/Notification
  */
 const mongoose = require('mongoose');
 
