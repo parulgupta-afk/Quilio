@@ -1,5 +1,6 @@
 /**
  * Notification routes for fetching and marking user notifications as read.
+ * @module routes/notifications
  */
 const express = require('express');
 const router = express.Router();
