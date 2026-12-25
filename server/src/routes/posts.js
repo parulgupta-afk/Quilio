@@ -1,5 +1,6 @@
 /**
  * Post routes for CRUD, forking, revision history, and restoration.
+ * @module routes/posts
  */
 const express = require('express');
 const router = express.Router();
