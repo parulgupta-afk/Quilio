@@ -1,6 +1,7 @@
 /**
  * Recommendation controller handling similar post lookup and personalized feeds.
  */
+const mongoose = require('mongoose');
 const Post = require('../models/Post');
 const EmbeddingChunk = require('../models/EmbeddingChunk');
 const Follow = require('../models/Follow');
@@ -43,6 +44,9 @@ async function getPostEmbedding(postId) {
 const getSimilarPosts = async (req, res) => {
   try {
     const postId = req.params.postId;
+    if (!mongoose.Types.ObjectId.isValid(postId)) {
+      return res.status(400).json({ message: 'Invalid post ID' });
+    }
     const limit = parseInt(req.query.limit) || 5;
 
     const sourceEmbedding = await getPostEmbedding(postId);
@@ -66,7 +70,6 @@ const getSimilarPosts = async (req, res) => {
     }
 
     // Bound candidates: recent published posts only (do not load full corpus)
-    const mongoose = require('mongoose');
     const oid = mongoose.Types.ObjectId.createFromHexString
       ? mongoose.Types.ObjectId.createFromHexString(String(postId))
       : new mongoose.Types.ObjectId(String(postId));
