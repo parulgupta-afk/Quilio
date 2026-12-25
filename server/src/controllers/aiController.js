@@ -1,6 +1,7 @@
 /**
  * AI controller handling RAG post chat, embedding generation, and write assistance.
  */
+const mongoose = require('mongoose');
 const Post = require('../models/Post');
 const EmbeddingChunk = require('../models/EmbeddingChunk');
 const { generateEmbedding, chatWithPost, writeWithAI } = require('../services/aiService');
@@ -26,6 +27,10 @@ const chatWithBlog = async (req, res) => {
   try {
     const { question, history = [] } = req.body;
     const postId = req.params.postId;
+
+    if (!mongoose.Types.ObjectId.isValid(postId)) {
+      return res.status(400).json({ message: 'Invalid post ID' });
+    }
 
     if (!question || !question.trim()) {
       return res.status(400).json({ message: 'Question is required' });
@@ -91,6 +96,9 @@ const chatWithBlog = async (req, res) => {
  */
 const generatePostEmbeddings = async (req, res) => {
   try {
+    if (!mongoose.Types.ObjectId.isValid(req.params.postId)) {
+      return res.status(400).json({ message: 'Invalid post ID' });
+    }
     const post = await Post.findById(req.params.postId);
     if (!post) {
       return res.status(404).json({ message: 'Post not found' });
