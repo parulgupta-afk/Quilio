@@ -110,7 +110,15 @@ const submitQuiz = async (req, res) => {
     }
 
     let correctCount = 0;
-    const detailedAnswers = answers.map((ans) => {
+    const seenIndices = new Set();
+    const detailedAnswers = answers
+      .filter((ans) => {
+        if (ans == null || typeof ans.questionIndex !== 'number') return false;
+        if (seenIndices.has(ans.questionIndex)) return false;
+        seenIndices.add(ans.questionIndex);
+        return true;
+      })
+      .map((ans) => {
       const question = quiz.questions[ans.questionIndex];
       const isCorrect =
         question &&
