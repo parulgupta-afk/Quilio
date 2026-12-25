@@ -1,5 +1,6 @@
 /**
  * Bookmark model linking users to their saved posts.
+ * @module models/Bookmark
  */
 const mongoose = require('mongoose');
 
