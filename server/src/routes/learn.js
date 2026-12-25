@@ -1,5 +1,6 @@
 /**
  * Learning routes for AI-generated study guides, quizzes, and user progress.
+ * @module routes/learn
  */
 const express = require('express');
 const router = express.Router();
