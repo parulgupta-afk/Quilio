@@ -1,5 +1,6 @@
 /**
  * PostRevision model storing versioned snapshots of post edits.
+ * @module models/PostRevision
  */
 const mongoose = require('mongoose');
 
