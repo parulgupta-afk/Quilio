@@ -1,5 +1,6 @@
 /**
  * Authentication routes for registration, login, OAuth, and session lookup.
+ * @module routes/auth
  */
 const express = require('express');
 const router = express.Router();
