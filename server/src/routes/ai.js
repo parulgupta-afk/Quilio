@@ -1,5 +1,6 @@
 /**
  * AI routes for RAG chat, post embedding generation, and writing assistance.
+ * @module routes/ai
  */
 const { aiTiming } = require('../middleware/requestTiming');
 const express = require('express');
