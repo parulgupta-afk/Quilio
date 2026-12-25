@@ -1,5 +1,6 @@
 /**
  * EmbeddingChunk model storing post text chunks and their vector embeddings.
+ * @module models/EmbeddingChunk
  */
 const mongoose = require('mongoose');
 
