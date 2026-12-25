@@ -1,5 +1,6 @@
 /**
  * Recommendation routes for similar posts and personalized feeds.
+ * @module routes/recommend
  */
 const express = require('express');
 const router = express.Router();
