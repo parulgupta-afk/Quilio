@@ -1,5 +1,6 @@
 /**
  * Search routes for querying posts and users.
+ * @module routes/search
  */
 const express = require('express');
 const router = express.Router();
