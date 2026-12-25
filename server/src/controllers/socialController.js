@@ -333,6 +333,9 @@ const addComment = async (req, res) => {
  */
 const getComments = async (req, res) => {
   try {
+    if (!mongoose.Types.ObjectId.isValid(req.params.postId)) {
+      return res.status(400).json({ message: 'Invalid post ID' });
+    }
     const comments = await Comment.find({ post: req.params.postId })
       .populate('author', 'name avatarUrl')
       .sort({ createdAt: 1 });
@@ -353,6 +356,9 @@ const getComments = async (req, res) => {
  */
 const deleteComment = async (req, res) => {
   try {
+    if (!mongoose.Types.ObjectId.isValid(req.params.commentId)) {
+      return res.status(400).json({ message: 'Invalid comment ID' });
+    }
     const comment = await Comment.findById(req.params.commentId);
 
     if (!comment) {
