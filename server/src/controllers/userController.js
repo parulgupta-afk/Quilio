@@ -1,6 +1,7 @@
 /**
  * User controller handling public profile retrieval and profile updates.
  */
+const mongoose = require('mongoose');
 const User = require('../models/User');
 const Follow = require('../models/Follow');
 
@@ -15,6 +16,9 @@ const Follow = require('../models/Follow');
  */
 const getUserProfile = async (req, res) => {
   try {
+    if (!mongoose.Types.ObjectId.isValid(req.params.id)) {
+      return res.status(400).json({ message: 'Invalid user ID' });
+    }
     const user = await User.findById(req.params.id).select(
       '-passwordHash -googleId'
     );
