@@ -1,5 +1,6 @@
 /**
  * Upload routes for handling image uploads to Cloudinary.
+ * @module routes/upload
  */
 const express = require('express');
 const router = express.Router();
